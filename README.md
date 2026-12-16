@@ -27,16 +27,24 @@ Linux Quest is a Windows desktop learning app for people starting with Linux. It
 
 ### Windows source setup
 
-1. Install Python 3.10 or later. Make sure the Python launcher (`py`) or `python` is available on `PATH`.
-2. Open the project folder and run `setup.bat` once. It creates `.venv`, installs the runtime requirements, prepares the user database, and checks imports.
-3. Run `run.bat` to start Linux Quest.
+1. Install Git and Python 3.10 or later. Make sure the Python launcher (`py`) or `python` is available on `PATH`.
+2. In PowerShell, clone the repository and change into the new project folder:
+
+   ```powershell
+   git clone https://github.com/anegalla/linux-quest.git
+   Set-Location .\linux-quest
+   ```
+
+3. Run `setup.bat` once. It creates `.venv`, installs the runtime requirements, prepares the user database, and checks imports.
+4. Run `run.bat` to start Linux Quest.
 
 The persistent database and user data live under `%USERPROFILE%\LinuxQuest\`; they are not stored in the repository. Setup does not delete existing progress.
 
 ### Run from PowerShell
 
+Run these commands from the repository root—the `linux-quest` folder created by `git clone`:
+
 ```powershell
-.\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe main.py
 ```
 
@@ -44,7 +52,7 @@ The persistent database and user data live under `%USERPROFILE%\LinuxQuest\`; th
 
 The repository does not include a prebuilt executable. If you have created a local one-folder build, run `release-icon\LinuxQuest\LinuxQuest.exe` and keep its adjacent `_internal` directory. Generated executables are excluded from Git. A verified distributable can be published separately as a GitHub Release asset.
 
-To rebuild it:
+To rebuild it, first run PowerShell from the repository root, then install the development dependencies and build:
 
 ```powershell
 .\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
