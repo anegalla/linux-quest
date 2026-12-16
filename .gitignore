@@ -1,0 +1,52 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local Python tooling
+.venv/
+venv/
+env/
+.python-version
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Linux Quest user data and diagnostics
+*.sqlite
+*.sqlite3
+*.db
+*.db-*
+*.log
+
+# PyInstaller and generated Windows builds
+/build/
+/build-*/
+/dist/
+/release/
+/release-*/
+/LinuxQuest.spec
+*.pyz
+*.pkg
+*.exe
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary/editor files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
