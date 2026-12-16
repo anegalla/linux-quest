@@ -46,7 +46,7 @@ The persistent database and user data live under `%USERPROFILE%\LinuxQuest\`; th
 
 ### Windows executable
 
-A local one-folder build is available at `release-icon\LinuxQuest\LinuxQuest.exe`. Keep its adjacent `_internal` directory. Generated executables are excluded from Git; a distributable binary can be attached to a GitHub Release after the repository is published.
+The repository does not include a prebuilt executable. If you have created a local one-folder build, run `release-icon\LinuxQuest\LinuxQuest.exe` and keep its adjacent `_internal` directory. Generated executables are excluded from Git. A verified distributable can be published separately as a GitHub Release asset.
 
 To rebuild it:
 
@@ -126,7 +126,7 @@ The current verified suite has 18 passing tests. WSL is not available in all dev
 
 ## Contributing
 
-Contributions and issue reports are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request. The project is currently unlicensed; see the License section below.
+Contributions and issue reports are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request. Linux Quest is distributed under the MIT License; see the License section below.
 
 ## License
 
