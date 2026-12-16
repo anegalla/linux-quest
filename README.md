@@ -14,10 +14,6 @@ Linux Quest is a Windows desktop learning app for people starting with Linux. It
 - **WSL availability detection:** Settings can report whether WSL and a distribution are available. **The app does not open a real WSL terminal or execute commands in WSL.**
 - **Windows packaging:** a PyInstaller one-folder build can be created with the included penguin icon.
 
-### Screenshots
-
-No screenshots are included yet. Add genuine captures to [`screenshots/`](screenshots/) and link them here when available; do not use mockups as application screenshots.
-
 ## Technology
 
 - Python 3.10+
@@ -84,7 +80,6 @@ database/                SQLite repository and schema migrations
 learning/                Lesson content and completion validation
 missions/                Mission objectives and result validation
 packaging/               PyInstaller build specification
-screenshots/             Genuine app screenshots (to be added)
 simulator/               Isolated virtual filesystem
 terminal/                Simulated command interpreter
 tests/                   Database, filesystem, terminal, mission, and UI tests
